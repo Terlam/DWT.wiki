@@ -28,6 +28,7 @@ User:
 
 	 - title - string 
 
+         - photo - string 
 	
 	
 Position:
@@ -55,6 +56,7 @@ Genre:
 - profile
 - upload
 - music feed
+
 
 
 
