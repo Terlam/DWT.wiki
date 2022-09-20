@@ -1,4 +1,4 @@
-Welcome to the DWT wiki!
+## Welcome to the DWT wiki!
 
 Here's a lite version of the ERD for the DJ Duggy app
 
