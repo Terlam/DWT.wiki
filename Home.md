@@ -59,8 +59,12 @@ Genre:
 
 
 
-
 https://www.djcity.com/
+
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
 
 
 	
