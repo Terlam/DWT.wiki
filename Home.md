@@ -51,13 +51,14 @@ Genre:
 
 ### pages
 | name | assignee |
-- landing page | DeAndre
-- register
-- login
-- profile | Terrell
-- upload
-- music feed | Will
-- song page 
+| ----------- | ----------- |
+| landing page | DeAndre
+| register
+| login
+| profile | Terrell
+| upload | Terrell
+| music feed | Will
+|song page 
 
 
 
