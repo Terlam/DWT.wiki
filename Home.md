@@ -53,12 +53,12 @@ Genre:
 | name | assignee |
 | ----------- | ----------- |
 | landing page | DeAndre
-| register
-| login
+| register | Will
+| login | Will |
 | profile | Terrell
 | upload | Terrell
 | music feed | Will
-|song page 
+|song page | Terrell |
 
 
 
