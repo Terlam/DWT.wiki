@@ -5,17 +5,28 @@ Here's a lite version of the ERD for the DJ Duggy app
 
 User:
 	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - UserID (PK)
-	- DJname/UserName
+	
+- DJname/UserName
 	- first name - string 
+
 	- last name - string
+
 	- email - email
+
 	- password - string
+
 	- IG -string unique
+
 	- Twitter - string unique
+
 	- city - string
+
 	- dj - boolean
+
 	- artist - boolean
+
 	- title - string 
+
 	
 	
 Position:
