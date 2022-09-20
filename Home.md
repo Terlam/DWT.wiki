@@ -4,35 +4,35 @@ Here's a lite version of the ERD for the DJ Duggy app
 
 
 User:
-	UserID (PK)
-	DJname/UserName
-	first name - string 
-	last name - string
-	email - email
-	password - string
-	IG -string unique
-	Twitter - string unique
-	city - string
-	dj - boolean
-	artist - boolean
-	title - string 
+	- UserID (PK)
+	- DJname/UserName
+	- first name - string 
+	- last name - string
+	- email - email
+	- password - string
+	- IG -string unique
+	- Twitter - string unique
+	- city - string
+	- dj - boolean
+	- artist - boolean
+	- title - string 
 	
 	
 Position:
-	UserID (FK)
-	UserTitle - string
+	- UserID (FK)
+	- UserTitle - string
 	
 Song:
-	SongID (PK)
-	audiofile
-	release Date
-	genre
-	author
-	title
-	userID (FK)
+	- SongID (PK)
+	- audiofile
+	- release Date
+	- genre
+	- author
+	- title
+	- userID (FK)
 
 Genre:
-	songID (FK)
-	genre
-	(together are primary keys)
+	- songID (FK)
+	- genre
+	- (together are primary keys)
 	
