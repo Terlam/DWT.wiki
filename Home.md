@@ -6,26 +6,26 @@ Here's a lite version of the ERD for the DJ Duggy app
 User:
 	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - UserID (PK)
 	
-- DJname/UserName
-	- first name - string 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- DJname/UserName
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- first name - string 
 
-	- last name - string
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- last name - string
 
-	- email - email
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- email - email
 
-	- password - string
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- password - string
 
-	- IG -string unique
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- IG -string unique
 
-	- Twitter - string unique
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Twitter - string unique
 
-	- city - string
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- city - string
 
-	- dj - boolean
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- dj - boolean
 
-	- artist - boolean
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- artist - boolean
 
-	- title - string 
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- title - string 
 
 	
 	
