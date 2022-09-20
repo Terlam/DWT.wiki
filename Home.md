@@ -47,4 +47,15 @@ Genre:
 	- songID (FK)
 	- genre
 	- (together are primary keys)
+
+### pages
+- landing page
+- register
+- login
+- profile
+-- upload
+- download
+- register
+
+
 	
