@@ -50,6 +50,7 @@ Genre:
 	- (together are primary keys)
 
 ### pages
+| name | assignee |
 - landing page | DeAndre
 - register
 - login
@@ -62,7 +63,7 @@ Genre:
 
 https://www.djcity.com/
 
-## erd
+## ERD
 
 ### user
 
