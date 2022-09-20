@@ -50,20 +50,25 @@ Genre:
 	- (together are primary keys)
 
 ### pages
-- landing page
+- landing page | DeAndre
 - register
 - login
-- profile
+- profile | Terrell
 - upload
-- music feed
+- music feed | Will
+- song page 
 
 
 
 https://www.djcity.com/
 
+## erd
+
+### user
+
 | title      | type |
 | ----------- | ----------- |
-| Header      | Title       |
+| user      | Title       |
 | Paragraph   | Text        |
 
 
