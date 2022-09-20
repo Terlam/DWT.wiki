@@ -53,9 +53,12 @@ Genre:
 - register
 - login
 - profile
--- upload
-- download
-- register
+- upload
+- music feed
+
+
+
+https://www.djcity.com/
 
 
 	
