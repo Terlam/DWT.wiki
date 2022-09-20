@@ -4,8 +4,8 @@ Here's a lite version of the ERD for the DJ Duggy app
 
 
 User:
-	- UserID (PK)
-	- DJname/UserName
+	* UserID (PK)
+	* DJname/UserName
 	- first name - string 
 	- last name - string
 	- email - email
