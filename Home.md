@@ -61,7 +61,7 @@ Genre:
 
 https://www.djcity.com/
 
-| Syntax      | Description |
+| title      | type |
 | ----------- | ----------- |
 | Header      | Title       |
 | Paragraph   | Text        |
