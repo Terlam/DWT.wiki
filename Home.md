@@ -68,10 +68,13 @@ https://www.djcity.com/
 
 ### user
 
-| title      | type |
+| column      | type |
 | ----------- | ----------- |
-| user      | Title       |
-| Paragraph   | Text        |
+| user_id      | varchar       |
+| user_name   | varchar        |
+| first_name | varchar |
+| lastame | varchar |
+| email| varchar | 
 
 
 	
