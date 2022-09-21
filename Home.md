@@ -52,7 +52,7 @@ Genre:
 ### pages
 | name | assignee | link |
 | ----------- | ----------- | ----------- |
-| landing page | DeAndre
+| landing page | DeAndre | https://xd.adobe.com/view/10681fa4-d585-48bc-b8cc-d28130d5c316-453b/screen/7a3f0fa8-dbb9-4d6a-b275-2fc3cc904fb3 |
 | register | Will
 | login | Will |
 | profile | Terrell
