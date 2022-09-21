@@ -2,7 +2,7 @@
 ## ERD
 Here's a lite version of the ERD for the DJ Duggy app
 
-### User:
+### User
 	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - UserID (PK)
 	
          - DJname/UserName
@@ -37,11 +37,11 @@ Here's a lite version of the ERD for the DJ Duggy app
 | lastame | varchar |
 | email| varchar | 
 	
-### Position:
+### Position
 	- UserID (FK)
 	- UserTitle - string
 	
-### Song:
+### Song
 	- SongID (PK)
 	- audiofile
 	- release Date
@@ -50,12 +50,12 @@ Here's a lite version of the ERD for the DJ Duggy app
 	- title
 	- userID (FK)
 
-### Genre:
+### Genre
 	- songID (FK)
 	- genre
 	- (together are primary keys)
 
-## pages
+## App Pages
 | name | assignee | link |
 | ----------- | ----------- | ----------- |
 | landing page | DeAndre | https://xd.adobe.com/view/10681fa4-d585-48bc-b8cc-d28130d5c316-453b/screen/7a3f0fa8-dbb9-4d6a-b275-2fc3cc904fb3 |
@@ -69,6 +69,9 @@ Here's a lite version of the ERD for the DJ Duggy app
 
 ## other record pools
 https://www.djcity.com/
+
+## Software Stack
+We are planning to use the MERN stack to build this project. This includes Mongo DB, Express.js, React, and Node.js.
 
 
 
