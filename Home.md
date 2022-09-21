@@ -50,8 +50,8 @@ Genre:
 	- (together are primary keys)
 
 ### pages
-| name | assignee |
-| ----------- | ----------- |
+| name | assignee | link |
+| ----------- | ----------- | ----------- |
 | landing page | DeAndre
 | register | Will
 | login | Will |
