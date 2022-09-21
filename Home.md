@@ -1,1 +1,2 @@
-This will serve as the home page.
+## Welcome to the DWT wiki!
+Project list:
