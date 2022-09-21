@@ -66,7 +66,7 @@ Here's a lite version of the ERD for the DJ Duggy app
 |song page | Terrell |
 
 
-## other record pools
+## Other Record pools
 https://www.djcity.com/
 
 ## Software Stack
