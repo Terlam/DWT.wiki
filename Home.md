@@ -1,9 +1,8 @@
 ## Welcome to the DWT wiki!
-
+## ERD
 Here's a lite version of the ERD for the DJ Duggy app
 
-
-User:
+### User:
 	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - UserID (PK)
 	
          - DJname/UserName
@@ -29,13 +28,20 @@ User:
 	 - title - string 
 
          - photo - string 
+#### table version in progress...
+| column      | type |
+| ----------- | ----------- |
+| user_id      | varchar       |
+| user_name   | varchar        |
+| first_name | varchar |
+| lastame | varchar |
+| email| varchar | 
 	
-	
-Position:
+### Position:
 	- UserID (FK)
 	- UserTitle - string
 	
-Song:
+### Song:
 	- SongID (PK)
 	- audiofile
 	- release Date
@@ -44,12 +50,12 @@ Song:
 	- title
 	- userID (FK)
 
-Genre:
+### Genre:
 	- songID (FK)
 	- genre
 	- (together are primary keys)
 
-### pages
+## pages
 | name | assignee | link |
 | ----------- | ----------- | ----------- |
 | landing page | DeAndre | https://xd.adobe.com/view/10681fa4-d585-48bc-b8cc-d28130d5c316-453b/screen/7a3f0fa8-dbb9-4d6a-b275-2fc3cc904fb3 |
@@ -61,20 +67,11 @@ Genre:
 |song page | Terrell |
 
 
-
+## other record pools
 https://www.djcity.com/
 
-## ERD
 
-### user
 
-| column      | type |
-| ----------- | ----------- |
-| user_id      | varchar       |
-| user_name   | varchar        |
-| first_name | varchar |
-| lastame | varchar |
-| email| varchar | 
 
 
 	
