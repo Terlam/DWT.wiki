@@ -2,4 +2,4 @@
 Project list:
 - [Record Pool](https://github.com/Terlam/DWT/wiki/Dj-Duggy-Record-Pool)
 - [Video App]()
-- [Movie Social App]()
+- [Movie Social App](https://github.com/Terlam/DWT/wiki/Movie-Social-App)
