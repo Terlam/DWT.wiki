@@ -65,6 +65,8 @@ Here's a lite version of the ERD for the DJ Duggy app
 | music feed | Will
 |song page | Terrell |
 
+Figma Link:
+https://www.figma.com/file/lqQQFMKX0WUWvNbqPOa6h7/dj_duggy_mockup
 
 ## Other Record pools
 https://www.djcity.com/
